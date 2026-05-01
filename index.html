@@ -3,196 +3,222 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bookkeeping Services</title>
+  <title>Coleen Aznar | CPA Financial Services</title>
+
   <style>
+    /* =====================
+       MODERN FINTECH STYLE
+    ====================== */
+
     body {
       margin: 0;
-      font-family: Arial, sans-serif;
-      background-color: #f5f7fa;
-      color: #333;
+      font-family: 'Inter', Arial, sans-serif;
+      background: #0f0f14;
+      color: #eaeaea;
+      line-height: 1.6;
     }
 
+    /* NAV / HEADER */
     header {
-      background-color: #1f4e79;
-      color: white;
+      background: radial-gradient(circle at top, #2a0a12, #0f0f14 70%);
       text-align: center;
-      padding: 80px 20px;
+      padding: 100px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      width: 500px;
+      height: 500px;
+      background: rgba(122,31,43,0.25);
+      filter: blur(120px);
+      top: -100px;
+      left: -100px;
     }
 
     header h1 {
-      margin: 0;
-      font-size: 42px;
+      font-size: 46px;
+      margin: 10px 0;
+      letter-spacing: 1px;
     }
 
     header p {
-      margin-top: 15px;
+      color: #cfcfcf;
       font-size: 18px;
+      max-width: 700px;
+      margin: auto;
     }
 
+    .logo {
+      width: 90px;
+      border-radius: 50%;
+      border: 2px solid #7a1f2b;
+      margin-bottom: 15px;
+    }
+
+    /* BUTTONS */
     .btn {
       display: inline-block;
       margin-top: 20px;
-      padding: 12px 24px;
-      background-color: white;
-      color: #1f4e79;
+      padding: 12px 22px;
+      background: linear-gradient(135deg, #7a1f2b, #a83244);
+      color: white;
       text-decoration: none;
-      border-radius: 5px;
+      border-radius: 8px;
       font-weight: bold;
+      transition: 0.2s ease;
     }
 
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(122,31,43,0.3);
+    }
+
+    /* SECTIONS */
     section {
-      padding: 60px 20px;
-      max-width: 1000px;
+      padding: 80px 20px;
+      max-width: 1100px;
       margin: auto;
     }
 
     h2 {
-      color: #1f4e79;
+      color: #ffffff;
       margin-bottom: 20px;
+      font-size: 28px;
     }
 
-    .services,
-    .clients {
+    /* GLASS CARDS */
+    .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
       gap: 20px;
     }
 
     .card {
-      background: white;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
       padding: 25px;
+      border-radius: 14px;
+      backdrop-filter: blur(10px);
+      transition: 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(122,31,43,0.5);
+    }
+
+    /* CALENDAR */
+    .calendar-box {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      padding: 30px;
+      border-radius: 14px;
+      backdrop-filter: blur(10px);
+    }
+
+    iframe {
+      width: 100%;
+      height: 600px;
+      border: none;
       border-radius: 10px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
     }
 
+    /* FOOTER */
     footer {
-      background-color: #1f4e79;
-      color: white;
       text-align: center;
-      padding: 30px 20px;
+      padding: 40px;
+      background: #0b0b10;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      color: #aaa;
     }
 
-    .contact-info p {
-      margin: 10px 0;
+    /* MOBILE */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 32px;
+      }
+
+      section {
+        padding: 60px 15px;
+      }
+
+      iframe {
+        height: 450px;
+      }
     }
+
   </style>
 </head>
+
 <body>
 
-  <header>
-    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Bitmap_Logo.png" alt="Logo" style="width:80px; border-radius:50%; margin-bottom:20px;">
-    <h1>Coleen Aznar Bookkeeping Services</h1>
-    <p>Certified Public Accountant providing reliable bookkeeping, payroll, reconciliation, and financial management support for growing businesses and non-profit organizations.</p>
-    <a href="#contact" class="btn">Contact Me</a>
-    <a href="resume.pdf" class="btn" style="margin-left:10px;">Download Resume</a>
-  </header>
+<header>
+  <img class="logo" src="images/logo.png" alt="CPA Logo" />
+  <h1>Coleen Aznar, CPA</h1>
+  <p>Modern Financial & Bookkeeping Solutions for Startups, SMEs, and Non-Profits</p>
 
-  <section id="about">
-    <h2>About Me</h2>
-    <p>
-      I am Coleen Aznar, a Certified Public Accountant with experience in bookkeeping, tax accounting, payroll processing, financial reporting, audit preparation, and non-profit accounting. I have worked with U.S. construction companies, non-profit organizations, and freelance clients, helping maintain accurate financial records and efficient accounting processes. My goal is to help business owners stay financially organized so they can focus on growth and operations with confidence.
-    </p>
-  </section>
+  <a class="btn" href="#contact">Get in Touch</a>
+  <a class="btn" href="resume.pdf">Download CV</a>
+</header>
 
-  <section id="services">
-    <p style="margin-bottom:30px;">Experienced in bookkeeping, payroll processing, reconciliations, financial reporting, and accounting software management for businesses and non-profit organizations.</p>
-    <h2>Services</h2>
-    <div class="services">
-      <div class="card">
-        <h3>Payroll Processing</h3>
-        <p>Managed payroll processing using Paycor and QuickBooks Online.</p>
-      </div>
-      <div class="card">
-        <h3>Bookkeeping</h3>
-        <p>Accurate and organized bookkeeping support for your business.</p>
-      </div>
+<section>
+  <h2>About</h2>
+  <div class="card">
+    CPA (Philippines) & U.S. CPA Candidate specializing in bookkeeping, financial systems, automation, payroll, and startup accounting operations.
+  </div>
+</section>
 
-      <div class="card">
-        <h3>Bank Reconciliations</h3>
-        <p>Ensuring financial records match bank statements accurately.</p>
-      </div>
+<section>
+  <h2>Services</h2>
+  <div class="grid">
+    <div class="card">Automated Bookkeeping Systems</div>
+    <div class="card">Payroll & Compliance</div>
+    <div class="card">Financial Reporting Dashboards</div>
+    <div class="card">Bank Reconciliation Automation</div>
+    <div class="card">Startup Finance Setup</div>
+  </div>
+</section>
 
-      <div class="card">
-        <h3>Financial Reporting</h3>
-        <p>Clear financial reports to help support business decisions.</p>
-      </div>
+<section>
+  <h2>Clients</h2>
+  <div class="grid">
+    <div class="card">Concreit Inc.</div>
+  </div>
+</section>
 
-      <div class="card">
-        <h3>BILL.com & QuickBooks Support</h3>
-        <p>Experienced in BILL.com, QuickBooks Online/Desktop, Divvy, Paycor, and Buildertrend.</p>
-      </div>
-    </div>
-  </section>
+<section>
+  <h2>Tools & Systems</h2>
+  <div class="grid">
+    <div class="card">QuickBooks Online</div>
+    <div class="card">BILL.com</div>
+    <div class="card">Xero</div>
+    <div class="card">Buildertrend</div>
+    <div class="card">Paycor</div>
+    <div class="card">Automation Workflows</div>
+  </div>
+</section>
 
-  <section id="clients">
-    <p style="margin-bottom:30px;">Trusted by business owners and organizations to maintain accurate and efficient financial records.</p>
-    <h2>Clients</h2>
-    <div class="clients">
-      <div class="card">
-        <h3>Concreit Inc.</h3>
-        <p>Provided bookkeeping and financial management support, ensuring accurate records, payroll processing, reconciliations, and streamlined financial operations.</p>
-      </div>
-    </div>
-  </section>
+<section>
+  <h2>Book a Consultation</h2>
+  <div class="calendar-box">
+    <iframe src="https://calendly.com/" title="Booking"></iframe>
+  </div>
+</section>
 
-  <section id="certifications">
-    <h2>Professional Credentials</h2>
-    <div class="services">
-      <div class="card">
-        <h3>Philippine Certified Public Accountant (CPA)</h3>
-        <p>Licensed CPA in the Philippines with experience in bookkeeping, tax, payroll, and financial reporting.</p>
-      </div>
-      <div class="card">
-        <h3>U.S. CPA Candidate</h3>
-        <p>Currently pursuing U.S. CPA certification to expand expertise in U.S. accounting standards and compliance.</p>
-      </div>
-    </div>
-  </section>
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card">
+    Email: coleenaznar@email.com<br/>
+    LinkedIn: linkedin.com/in/coleenaznar
+  </div>
+</section>
 
-  <section id="tools">
-    <h2>Software & Tools</h2>
-    <div class="services">
-      <div class="card">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/4/46/Intuit_QuickBooks_logo.svg" alt="QuickBooks" style="width:100%; max-height:60px; object-fit:contain; margin-bottom:15px;">
-        <h3>QuickBooks Online/Desktop</h3>
-      </div>
-      <div class="card">
-        <img src="https://seeklogo.com/images/B/bill-com-logo-6A7A2D0E6D-seeklogo.com.png" alt="BILL.com" style="width:100%; max-height:60px; object-fit:contain; margin-bottom:15px;">
-        <h3>BILL.com</h3>
-      </div>
-      <div class="card">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Xero_software_logo.svg" alt="Xero" style="width:100%; max-height:60px; object-fit:contain; margin-bottom:15px;">
-        <h3>Xero</h3>
-      </div>
-      <div class="card">
-        <img src="https://buildertrend.com/wp-content/uploads/2022/02/Buildertrend-logo.png" alt="Buildertrend" style="width:100%; max-height:60px; object-fit:contain; margin-bottom:15px;">
-        <h3>Buildertrend</h3>
-      </div>
-      <div class="card"><h3>Paycor</h3></div>
-      <div class="card"><h3>Monday.com</h3></div>
-    </div>
-  </section>
-
-  <section id="testimonials">
-    <h2>Why Clients Work With Me</h2>
-    <div class="card">
-      <p>Reliable, detail-oriented, and committed to maintaining accurate financial records and efficient accounting processes.</p>
-    </div>
-  </section>
-
-  <section id="contact">
-    <h2>Contact Me</h2>
-    <div class="contact-info">
-      <p><strong>Email:</strong> coleenaznar@email.com</p>
-      <p><strong>Phone:</strong> +63 XXX XXX XXXX</p>
-      <p><strong>LinkedIn:</strong> linkedin.com/in/coleenaznar</p>
-    </div>
-  </section>
-
-  <footer>
-    <p>© 2026 Coleen Aznar Bookkeeping Services. All rights reserved.</p>
-  <p style="margin-top:10px; font-size:14px;">Certified Public Accountant | QuickBooks Online Advisor | BILL.com Certified | Xero Advisor Certified</p>
-  </footer>
+<footer>
+  © 2026 Coleen Aznar | CPA Financial Services
+</footer>
 
 </body>
 </html>
