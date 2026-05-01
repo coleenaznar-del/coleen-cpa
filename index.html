@@ -7,89 +7,72 @@
 
   <style>
     /* =====================
-       MODERN FINTECH STYLE
+       CLEAN LIGHT FINTECH STYLE
     ====================== */
 
     body {
       margin: 0;
-      font-family: 'Inter', Arial, sans-serif;
-      background: #0f0f14;
-      color: #eaeaea;
+      font-family: Arial, sans-serif;
+      background: #f6f7fb;
+      color: #1f1f1f;
       line-height: 1.6;
     }
 
-    /* NAV / HEADER */
     header {
-      background: radial-gradient(circle at top, #2a0a12, #0f0f14 70%);
+      background: linear-gradient(135deg, #6b1f2b, #9b2c3d);
+      color: white;
       text-align: center;
-      padding: 100px 20px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    header::before {
-      content: '';
-      position: absolute;
-      width: 500px;
-      height: 500px;
-      background: rgba(122,31,43,0.25);
-      filter: blur(120px);
-      top: -100px;
-      left: -100px;
+      padding: 90px 20px;
     }
 
     header h1 {
-      font-size: 46px;
+      font-size: 42px;
       margin: 10px 0;
-      letter-spacing: 1px;
     }
 
     header p {
-      color: #cfcfcf;
       font-size: 18px;
-      max-width: 700px;
+      opacity: 0.95;
+      max-width: 750px;
       margin: auto;
     }
 
     .logo {
-      width: 90px;
+      width: 95px;
       border-radius: 50%;
-      border: 2px solid #7a1f2b;
+      border: 3px solid white;
       margin-bottom: 15px;
     }
 
-    /* BUTTONS */
     .btn {
       display: inline-block;
       margin-top: 20px;
       padding: 12px 22px;
-      background: linear-gradient(135deg, #7a1f2b, #a83244);
-      color: white;
+      background: white;
+      color: #6b1f2b;
       text-decoration: none;
-      border-radius: 8px;
       font-weight: bold;
-      transition: 0.2s ease;
+      border-radius: 8px;
+      transition: 0.2s;
     }
 
     .btn:hover {
       transform: translateY(-2px);
-      box-shadow: 0 10px 20px rgba(122,31,43,0.3);
+      background: #f0f0f0;
     }
 
-    /* SECTIONS */
     section {
-      padding: 80px 20px;
+      padding: 70px 20px;
       max-width: 1100px;
       margin: auto;
     }
 
     h2 {
-      color: #ffffff;
+      color: #6b1f2b;
       margin-bottom: 20px;
       font-size: 28px;
     }
 
-    /* GLASS CARDS */
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -97,26 +80,18 @@
     }
 
     .card {
-      background: rgba(255,255,255,0.05);
-      border: 1px solid rgba(255,255,255,0.08);
+      background: white;
+      border-radius: 14px;
+      padding: 25px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      border-top: 4px solid #7a1f2b;
+    }
+
+    .calendar-box {
+      background: white;
       padding: 25px;
       border-radius: 14px;
-      backdrop-filter: blur(10px);
-      transition: 0.2s ease;
-    }
-
-    .card:hover {
-      transform: translateY(-5px);
-      border-color: rgba(122,31,43,0.5);
-    }
-
-    /* CALENDAR */
-    .calendar-box {
-      background: rgba(255,255,255,0.05);
-      border: 1px solid rgba(255,255,255,0.08);
-      padding: 30px;
-      border-radius: 14px;
-      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
     }
 
     iframe {
@@ -126,28 +101,17 @@
       border-radius: 10px;
     }
 
-    /* FOOTER */
     footer {
       text-align: center;
       padding: 40px;
-      background: #0b0b10;
-      border-top: 1px solid rgba(255,255,255,0.08);
-      color: #aaa;
+      background: #2b2b2b;
+      color: white;
+      margin-top: 40px;
     }
 
-    /* MOBILE */
     @media (max-width: 768px) {
-      header h1 {
-        font-size: 32px;
-      }
-
-      section {
-        padding: 60px 15px;
-      }
-
-      iframe {
-        height: 450px;
-      }
+      header h1 { font-size: 32px; }
+      iframe { height: 450px; }
     }
 
   </style>
@@ -158,27 +122,43 @@
 <header>
   <img class="logo" src="images/logo.png" alt="CPA Logo" />
   <h1>Coleen Aznar, CPA</h1>
-  <p>Modern Financial & Bookkeeping Solutions for Startups, SMEs, and Non-Profits</p>
+  <p>Certified Public Accountant (Philippines) | U.S. CPA Candidate | Xero & QuickBooks Certified | Financial Systems & Bookkeeping Specialist</p>
 
-  <a class="btn" href="#contact">Get in Touch</a>
+  <a class="btn" href="#contact">Contact Me</a>
   <a class="btn" href="resume.pdf">Download CV</a>
 </header>
 
 <section>
-  <h2>About</h2>
+  <h2>About Me</h2>
   <div class="card">
-    CPA (Philippines) & U.S. CPA Candidate specializing in bookkeeping, financial systems, automation, payroll, and startup accounting operations.
+    I am a Certified Public Accountant (Philippines) and U.S. CPA Candidate with strong experience in bookkeeping, financial reporting, payroll processing, tax preparation, and audit support for U.S.-based companies and non-profit organizations.
+    <br><br>
+    I specialize in managing end-to-end accounting processes including accounts payable, accounts receivable, bank reconciliations, month-end close, and financial statement preparation using tools such as QuickBooks Online, Xero, BILL.com, Paycor, and Buildertrend.
+    <br><br>
+    My background includes working with construction companies, non-profit organizations, and freelance clients where I helped improve financial accuracy, streamline workflows, and support CFO-level reporting needs such as budgeting, forecasting, and audit preparation.
+    <br><br>
+    My goal is to help businesses maintain clean, reliable financial records so they can focus on growth and decision-making with confidence.
   </div>
 </section>
 
 <section>
   <h2>Services</h2>
   <div class="grid">
-    <div class="card">Automated Bookkeeping Systems</div>
-    <div class="card">Payroll & Compliance</div>
-    <div class="card">Financial Reporting Dashboards</div>
-    <div class="card">Bank Reconciliation Automation</div>
-    <div class="card">Startup Finance Setup</div>
+    <div class="card">Bookkeeping & Month-End Close</div>
+    <div class="card">Payroll Processing</div>
+    <div class="card">Bank Reconciliation</div>
+    <div class="card">Financial Reporting</div>
+    <div class="card">AP/AR Management</div>
+  </div>
+</section>
+
+<section>
+  <h2>Credentials</h2>
+  <div class="grid">
+    <div class="card">Philippine Certified Public Accountant</div>
+    <div class="card">U.S. CPA Candidate</div>
+    <div class="card">Xero Certified Advisor</div>
+    <div class="card">QuickBooks Online Certified ProAdvisor</div>
   </div>
 </section>
 
@@ -190,14 +170,37 @@
 </section>
 
 <section>
-  <h2>Tools & Systems</h2>
+  <h2>Software & Tools</h2>
   <div class="grid">
-    <div class="card">QuickBooks Online</div>
-    <div class="card">BILL.com</div>
-    <div class="card">Xero</div>
-    <div class="card">Buildertrend</div>
-    <div class="card">Paycor</div>
-    <div class="card">Automation Workflows</div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/46/Intuit_QuickBooks_logo.svg" style="width:120px; margin-bottom:10px;" />
+      <p>QuickBooks Online</p>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Xero_software_logo.svg" style="width:120px; margin-bottom:10px;" />
+      <p>Xero</p>
+    </div>
+
+    <div class="card">
+      <img src="https://seeklogo.com/images/B/bill-com-logo-6A7A2D0E6D-seeklogo.com.png" style="width:120px; margin-bottom:10px;" />
+      <p>BILL.com</p>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Paycor_logo.svg" style="width:120px; margin-bottom:10px;" />
+      <p>Paycor</p>
+    </div>
+
+    <div class="card">
+      <img src="https://buildertrend.com/wp-content/uploads/2022/02/Buildertrend-logo.png" style="width:120px; margin-bottom:10px;" />
+      <p>Buildertrend</p>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Monday.com_Logo.svg" style="width:120px; margin-bottom:10px;" />
+      <p>Monday.com</p>
+    </div>
   </div>
 </section>
 
@@ -205,6 +208,59 @@
   <h2>Book a Consultation</h2>
   <div class="calendar-box">
     <iframe src="https://calendly.com/" title="Booking"></iframe>
+  </div>
+</section>
+
+<section>
+  <h2>Professional Experience</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>QBO Accountant (Non-Profit Construction)</h3>
+      <p>Managed payroll, AP/AR, bill payments, credit card processing, reconciliations, and month-end close using QuickBooks Online.</p>
+    </div>
+
+    <div class="card">
+      <h3>Tax Accountant</h3>
+      <p>Handled Philippine tax compliance, filings, due diligence, and tax audit/review for merger and consolidation clients.</p>
+    </div>
+
+    <div class="card">
+      <h3>Inventory Audit Associate</h3>
+      <p>Assisted in physical inventory counts and audit procedures for client reporting accuracy.</p>
+    </div>
+
+    <div class="card">
+      <h3>Freelance Bookkeeper</h3>
+      <p>Provided bookkeeping services to multiple local business clients including reconciliations and reporting.</p>
+    </div>
+
+    <div class="card">
+      <h3>Bank Assistant</h3>
+      <p>Supported daily banking operations and assisted operating officers with financial processes.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Additional Systems & Clients</h2>
+  <div class="grid">
+    <div class="card">Nationwide</div>
+    <div class="card">Home Depot Credit Services</div>
+    <div class="card">Principal Life Insurance</div>
+    <div class="card">UnitedHealth Care</div>
+    <div class="card">Menards</div>
+    <div class="card">Lowe's Credit</div>
+    <div class="card">Suralink</div>
+  </div>
+</section>
+
+<section>
+  <h2>Supported CFO Work</h2>
+  <div class="grid">
+    <div class="card">Year-End Audit Preparation</div>
+    <div class="card">Workers Compensation Audit</div>
+    <div class="card">Forecasting & Financial Modeling</div>
+    <div class="card">Budgeting & Planning</div>
   </div>
 </section>
 
